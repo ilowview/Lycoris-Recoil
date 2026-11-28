@@ -2,28 +2,28 @@ document.addEventListener("DOMContentLoaded", () => {
   const chisatoImg = document.getElementById("chisato");
   if (chisatoImg) {
     chisatoImg.addEventListener("click", () => {
-      window.location.href = "https://vioufp.mimo.run/chisato.html";
+      window.location.href = "/chisato.html";
     });
   }
 
   const takinaImg = document.getElementById("takina");
   if (takinaImg) {
     takinaImg.addEventListener("click", () => {
-      window.location.href = "https://vioufp.mimo.run/takina.html";
+      window.location.href = "/takina.html";
     });
   }
 
   const kurumiImg = document.getElementById("kurumi");
   if (kurumiImg) {
     kurumiImg.addEventListener("click", () => {
-      window.location.href = "https://vioufp.mimo.run/kurumi.html";
+      window.location.href = "/kurumi.html";
     });
   }
 
   const mainAbout = document.getElementById("main_about");
   if (mainAbout) {
     mainAbout.addEventListener("click", () => {
-      window.location.href = "https://vioufp.mimo.run/about.html";
+      window.location.href = "/about.html";
     });
   }
 
@@ -105,9 +105,9 @@ document.addEventListener("DOMContentLoaded", () => {
 const checkWhereGoTo = document.getElementById("select");
   function goTo() {
   let linkText = checkWhereGoTo.options[checkWhereGoTo.selectedIndex].text;
-  let fullLink = "https://vioufp.mimo.run/" + linkText.toLowerCase() + ".html";
+  let fullLink = "https://ilowview.github.io/Lycoris-Recoil/" + linkText.toLowerCase() + ".html";
   if (linkText === "Main") {
-      window.location.href = "https://vioufp.mimo.run/main.html";
+      window.location.href = "/main.html";
   } else {
     window.location.href = fullLink;
   }

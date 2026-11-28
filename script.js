@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const chisatoImg = document.getElementById("chisato");
   if (chisatoImg) {
     chisatoImg.addEventListener("click", () => {
-      window.location.href = "/chisato.html";
+      window.location.href = "/Lycoris-Recoil/chisato.html";
     });
   }
 
@@ -107,7 +107,7 @@ const checkWhereGoTo = document.getElementById("select");
   let linkText = checkWhereGoTo.options[checkWhereGoTo.selectedIndex].text;
   let fullLink = "https://ilowview.github.io/Lycoris-Recoil/" + linkText.toLowerCase() + ".html";
   if (linkText === "Main") {
-      window.location.href = "/main.html";
+      window.location.href = "/Lycoris-Recoil/main.html";
   } else {
     window.location.href = fullLink;
   }

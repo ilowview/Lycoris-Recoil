@@ -9,21 +9,21 @@ document.addEventListener("DOMContentLoaded", () => {
   const takinaImg = document.getElementById("takina");
   if (takinaImg) {
     takinaImg.addEventListener("click", () => {
-      window.location.href = "/takina.html";
+      window.location.href = "/Lycoris-Recoil/takina.html";
     });
   }
 
   const kurumiImg = document.getElementById("kurumi");
   if (kurumiImg) {
     kurumiImg.addEventListener("click", () => {
-      window.location.href = "/kurumi.html";
+      window.location.href = "/Lycoris-Recoil/kurumi.html";
     });
   }
 
   const mainAbout = document.getElementById("main_about");
   if (mainAbout) {
     mainAbout.addEventListener("click", () => {
-      window.location.href = "/about.html";
+      window.location.href = "/Lycoris-Recoil/about.html";
     });
   }
 
